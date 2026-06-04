@@ -1,0 +1,8 @@
+path: C:/Users/Hector/Documents/ProyectoCascoFinal/datasets
+train: images
+val: images
+
+names:
+  0: Con Casco
+  1: Ignorar
+  2: ¡ALERTA! Sin Casco
